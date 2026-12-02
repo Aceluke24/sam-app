@@ -1,4 +1,4 @@
-// Author: Luke Heaton - CIS Chapter 15 Lab 1 (AWS SAM Workshop)
+// Author: Luke Heaton - Chapter 15 Lab 1 (AWS SAM Workshop)
 /**
  *
  * Event doc: https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html#api-gateway-simple-proxy-for-lambda-input-format
@@ -16,7 +16,7 @@ export const lambdaHandler = async (event, context) => {
     const response = {
       statusCode: 200,
       body: JSON.stringify({
-        message: 'Hello my friend',
+        message: "I'm using canary deployments",
       })
     };
 
